@@ -365,7 +365,7 @@ V.settings = () => `<h1>Settings</h1>
   <h2>Import and export</h2><p class="lede">Export your ${esc(CFG.labels.many)} as a spreadsheet (CSV), or import a CSV whose column headings match the field names (${esc(F.slice(0, 4).map(f => f.label).join(", "))}…).</p>
   <div class="toolbar"><button class="btn" data-act="csv">Export as CSV</button><label class="btn" for="ci">Import a CSV</label><input id="ci" type="file" accept=".csv,text/csv" hidden data-act="importcsv"></div>
   <h2>Your data</h2><p class="lede">Everything, photos included, stays on this device. No account. Download a backup now and then.</p>
-  <div class="toolbar"><button class="btn" data-act="backup">Download a backup</button><label class="btn" for="rf">Restore a backup</label><input id="rf" type="file" accept=".json,application/json" hidden data-act="restore"></div><p class="small" style="margin-top:10px"><a href="https://LEGAL-PAGE-URL" target="_blank" rel="noopener">Privacy policy</a></p>
+  <div class="toolbar"><button class="btn" data-act="backup">Download a backup</button><label class="btn" for="rf">Restore a backup</label><input id="rf" type="file" accept=".json,application/json" hidden data-act="restore"></div><p class="small" style="margin-top:10px"><a href="https://pocketpursuits.github.io/legal/" target="_blank" rel="noopener">Privacy policy</a></p>
   <div class="toolbar"><button class="btn quiet" data-act="start">Start fresh</button>${S.example?"":'<button class="btn quiet" data-act="example">Show the example again</button>'}</div>
   <p class="small">Put it on your Home Screen: Safari → Share → Add to Home Screen, or Chrome → Install app.</p>
   ${CFG.settingsNote ? `<p class="small muted">${CFG.settingsNote}</p>` : ""}`;
